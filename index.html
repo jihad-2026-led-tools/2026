@@ -103,6 +103,7 @@ tr:hover td{background:rgba(47,123,255,.07)}section.w{padding:88px 18px}.sub{lin
 footer .note{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.rv.on{opacity:1;transform:none}
 </style>
+<script data-goatcounter="https://jdled.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="hd"><a class="lg" href="#home">JD<span>LED SCREEN OPERATOR</span></a><nav><a href="#calc">الحاسبة</a><a href="#inst">أدوات الفيديو</a><a href="#contact">تواصل</a><a class="hb" href="#calc">ابدأ الحساب</a></nav></header>
@@ -425,7 +426,7 @@ $('jr').insertAdjacentHTML('afterbegin',ROBOT);$('jav').innerHTML=ROBOT;
 function ctx(){const L=typeof LAST==='undefined'?null:LAST;if(!L)return 'ملاحظة: المستخدم لسا ما أدخل بيانات شاشة بالحاسبة. إذا سأل عن معالج أو كابلات أو طاقة لشاشته، اطلب منه المقاس والـ Pixel Pitch أولاً.';const T=L.T,m=L.S[0],sc=L.S.map(s=>s.n+': '+s.aw.toFixed(1)+'×'+s.ah.toFixed(1)+' م = '+s.Wp+'×'+s.Hp+' px، '+s.cab+' كابينة، '+s.po+' منفذ داتا').join(' | ');return 'بيانات شاشة المستخدم الحالية من الحاسبة (أرقام تقديرية للتخطيط): الأبعاد '+T.mw.toFixed(1)+' × '+T.mh.toFixed(1)+' م، Pixel Pitch '+L.pitch+' مم، كابينة '+L.cw*1000+'×'+L.ch*1000+' مم ('+m.cpx+'×'+m.rpx+' بكسل)، الدقة الكلية '+T.W+' × '+T.H+' بكسل ('+(T.px/1e6).toFixed(2)+' مليون بكسل)، '+T.cab+' كابينة، '+T.po+' منفذ داتا (الحاسبة تفترض '+PORT/1000+'k بكسل لكل منفذ)، الطاقة القصوى المقدّرة '+T.kw.toFixed(1)+' kW عند '+L.wm+' W/m² و'+(T.kw*1000/L.V).toFixed(1)+' A عند '+L.V+'V، المعالج المقترح من الحاسبة '+L.pn+' ('+L.pdT+')'+(L.alts?'، بدائل: '+L.alts:'')+'. تفصيل الشاشات: '+sc+'. عند أي مقارنة معالج استخدم هذه الأرقام وقارنها بسعة المعالج (بكسل، أقصى عرض/ارتفاع، منافذ) وبيّن الهامش، وإذا الموديل مش بجدول الحاسبة قول إنك بحاجة تتأكد من ورقة مواصفاته.'}
 function ctxSafe(){try{return ctx()}catch(e){return ''}}
 /* عنوان الباك إند: افتراضياً نفس النطاق /api/chat. للنطاق المختلف عرّف قبل هذا السكربت: window.JD_CHAT_ENDPOINT='https://.../api/chat' */
-const API=window.JD_CHAT_ENDPOINT||'https://falling-surf-f2aa.motazeyad2009.workers.dev/api/chat';
+const API=window.JD_CHAT_ENDPOINT||'/api/chat';
 const L=$('jl'),H=[];let busy=false;
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const md=s=>{let o='',t=null;const close=()=>{if(t){o+='</'+t+'>';t=null}},fmt=x=>x.replace(/^#{1,6}\s*/,'').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
