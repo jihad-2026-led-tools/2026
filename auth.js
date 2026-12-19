@@ -19,8 +19,8 @@
         <h2 id="jd-auth-title">أهلاً في JD LED Tools</h2>
         <p id="jd-auth-intro">سجّل دخولك أو أنشئ حساباً حتى تستخدم الحاسبة والشات وأدوات الموقع.</p>
         <p id="jd-auth-status" class="jd-auth-status"></p>
-        <div class="jd-auth-providers"><button class="jd-auth-provider" data-provider="google" type="button">الدخول عبر Google</button><button class="jd-auth-provider apple" data-provider="apple" type="button">الدخول عبر Apple</button></div>
-        <div class="jd-auth-divider">أو بالبريد / الهاتف</div>
+        <div class="jd-auth-providers" hidden><button class="jd-auth-provider" data-provider="google" type="button">الدخول عبر Google</button><button class="jd-auth-provider apple" data-provider="apple" type="button">الدخول عبر Apple</button></div>
+        <div class="jd-auth-divider">التسجيل بالبريد الإلكتروني</div>
         <div class="jd-auth-email-form">
           <label id="jd-auth-name-wrap" hidden>الاسم<input id="jd-auth-name" type="text" autocomplete="name"></label>
           <label>البريد الإلكتروني<input id="jd-auth-email" type="email" autocomplete="email"></label>
@@ -31,7 +31,7 @@
           <label id="jd-auth-code-wrap" hidden>رمز التحقق<input id="jd-auth-code" inputmode="numeric" autocomplete="one-time-code"></label>
         </div>
         <div class="jd-auth-actions"><button id="jd-auth-submit" type="button">دخول</button><button id="jd-auth-switch" type="button" class="secondary">إنشاء حساب</button></div>
-        <div class="jd-auth-switches"><button id="jd-auth-phone-toggle" type="button">الدخول برقم الهاتف</button><button id="jd-auth-email-toggle" type="button" hidden>الدخول بالبريد الإلكتروني</button><button id="jd-auth-reset" type="button">نسيت كلمة المرور؟</button></div>
+        <div class="jd-auth-switches"><button id="jd-auth-phone-toggle" type="button" hidden>الدخول برقم الهاتف</button><button id="jd-auth-email-toggle" type="button" hidden>الدخول بالبريد الإلكتروني</button><button id="jd-auth-reset" type="button">نسيت كلمة المرور؟</button></div>
       </div>
     </div>`;
   document.body.appendChild(root);
